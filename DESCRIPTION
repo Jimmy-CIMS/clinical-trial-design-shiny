@@ -1,0 +1,20 @@
+Package: ClinicalTrialDesign
+Title: Clinical Trial Design Shiny Application
+Version: 0.1.0
+Authors@R:
+    person("Jimmy", "CIMS", role = c("aut", "cre"),
+           email = "jimmy@cims.example.com")
+Description: Interactive Shiny application for clinical trial design including
+    sample size / power calculations, randomization schedule generation, and
+    trial design visualization.
+License: MIT
+Depends: R (>= 4.2.0)
+Imports:
+    shiny (>= 1.7.0),
+    bslib (>= 0.5.0),
+    DT (>= 0.28),
+    scales (>= 1.2.0)
+Suggests:
+    testthat (>= 3.0.0)
+Encoding: UTF-8
+RoxygenNote: 7.2.3
